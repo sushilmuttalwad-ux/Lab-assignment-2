@@ -1,0 +1,142 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f6f6;
+}
+
+
+.coffee-section {
+    padding: 40px;
+    background: url('https://i.imgur.com/gFeXU6r.png');
+}
+
+.main-title {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.coffee-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.coffee-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.coffee-card h2 {
+    margin: 0;
+}
+
+.price {
+    position: absolute;
+    right: 25px;
+    top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #d4a017;
+}
+
+.coffee-card p {
+    margin-top: 10px;
+    color: gray;
+}
+
+/* ---------------- FEATURES ---------------- */
+.features-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.features-box {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.feature img {
+    width: 70px;
+}
+
+.feature h3 {
+    margin-top: 10px;
+}
+
+.feature p {
+    color: gray;
+}
+
+/* ---------------- GUEST SECTION ---------------- */
+.guest-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.guest-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.guest-card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.guest-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+.guest-card p { color: gray; }
+
+.guest-card button {
+    margin-top: 10px;
+    padding: 8px 20px;
+    border: none;
+    background: #bd7260;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ---------------- BUY SECTION ---------------- */
+.buy-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.buy-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 0 40px;
+}
+
+.buy-card img {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.buy-card h3 {
+    margin-top: 10px;
+}
+
+.buy-card p {
+    color: gray;
+}
